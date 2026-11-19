@@ -1,4 +1,4 @@
-# **UNIDAD 1**
+# **UNIDAD 2**
 
 # Método de bisección:
 Método para encontrar raíces de funciones basado en el teorema del valor intermedio. Requiere un intervalo inicial [a,b] donde f(a)·f(b) < 0. En cada iteración divide el intervalo a la mitad (xr = (a+b)/2) y selecciona el subintervalo donde ocurre el cambio de signo. Converge lentamente pero de forma segura.
