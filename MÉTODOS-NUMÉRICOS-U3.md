@@ -3,6 +3,18 @@
 
 Método directo para resolver sistemas de ecuaciones lineales. Transforma la matriz aumentada en una matriz triangular superior mediante operaciones elementales de fila (intercambio, multiplicación y suma de filas). Una vez triangulada, se resuelve por sustitución hacia atrás. Proporciona la solución exacta (salvo errores de redondeo).
 
+## INTERFAZ
+
+1.El programa mostrará por defecto el máximo de ecuaciones que puede resolver. Con las flechas de navegación ("<" y ">") podrá cambiar el tamaño del sistema de ecuaciones.
+
+<img width="786" height="582" alt="Captura de pantalla 2026-11-19 a la(s) 5 02 27 pm" src="https://github.com/user-attachments/assets/75c3ffb6-1b0e-4d30-a611-44dda69f0be8" />
+<img width="695" height="429" alt="Captura de pantalla 2026-11-19 a la(s) 5 05 10 pm" src="https://github.com/user-attachments/assets/d84c0d3a-cc87-4481-9389-851b1ac7a742" />
+
+2.Ingrese el sistema de ecuaciones que desea resolver y oprima el botón de "Calcular". El programa le mostrará la aproximación de las soluciones o bien la solución exacta.
+
+<img width="743" height="566" alt="Captura de pantalla 2026-11-19 a la(s) 5 07 33 pm" src="https://github.com/user-attachments/assets/c099f43e-2fc7-40a0-8805-0df653aa7a11" />
+
+
 
 
 ## Método de Gauss-Seidel
