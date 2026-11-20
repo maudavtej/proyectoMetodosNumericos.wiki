@@ -4,7 +4,7 @@
 
 Es un método de factorización LU donde la matriz A = LU, con L triangular inferior con unos en la diagonal y U triangular superior. Se resuelve primero Lv = b (sustitución hacia adelante) y luego Ux = v (sustitución hacia atrás). Útil para resolver múltiples sistemas con la misma matriz A.
 
-## INTERFAZ
+## INTERFAZ Doolittle
 
 1. El programa muestra pantalla siguiente, donde se puede ingresar el sistema de ecuaciones.
 
@@ -23,6 +23,8 @@ Es un método de factorización LU donde la matriz A = LU, con L triangular infe
 
 ## Método de Crout
 Es otra variante de factorización LU donde A = LU, pero ahora U es triangular superior con unos en la diagonal (a diferencia de Doolittle, donde los unos están en L). El procedimiento de resolución es idéntico: Lv = b y luego Ux = v.
+
+## Interfaz Crout
 
 1. Al igual que en Doolittle, el programa mostrará la siguiente interfaz para ingresar el sistema de ecuaciones y sigue la misma dinámica.
 
