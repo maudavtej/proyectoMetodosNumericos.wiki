@@ -3,7 +3,7 @@
 # Método de bisección:
 Método para encontrar raíces de funciones basado en el teorema del valor intermedio. Requiere un intervalo inicial [a,b] donde f(a)·f(b) < 0. En cada iteración divide el intervalo a la mitad (xr = (a+b)/2) y selecciona el subintervalo donde ocurre el cambio de signo. Converge lentamente pero de forma segura.
 
-## INTERFAZ
+## Interfaz Bisección
 1. Seleccione el ejemplo que desee y oprima "Seleccionar"
 <img width="899" height="575" alt="Captura de pantalla 2026-11-19 a la(s) 4 10 34 pm" src="https://github.com/user-attachments/assets/742baaf8-c0a5-40d8-8671-12af405e8218" />
 
@@ -18,7 +18,7 @@ Método para encontrar raíces de funciones basado en el teorema del valor inter
 
 Método para aproximar raíces usando la recta tangente a la curva. Requiere un valor inicial cercano a la raíz y la derivada de la función. Fórmula iterativa: Xn+1 = Xn - f(Xn)/f'(Xn). Convergencia rápida (cuadrática) pero puede divergir si el valor inicial es malo o f'(Xn) ≈ 0.
 
-## INTERFAZ
+## Interfaz Newton
 1.Al igual que en el método de bisección, se utiliza un botón "Seleccionar" para elegir el ejemplo deseado
 <img width="877" height="317" alt="Captura de pantalla 2026-11-19 a la(s) 4 54 53 pm" src="https://github.com/user-attachments/assets/67a8f2a7-0f81-4e0a-9e08-7bca7a0a9eb8" />
 
@@ -34,7 +34,7 @@ Método para aproximar raíces usando la recta tangente a la curva. Requiere un 
 
 Similar a Newton, pero no requiere calcular la derivada. Usa dos aproximaciones iniciales X0 y X1 para construir una recta secante y estimar la pendiente. Fórmula: Xn+1 = Xn - f(Xn)·(Xn - Xn-1)/(f(Xn) - f(Xn-1)). Convergencia superlineal, más lento que Newton pero sin necesidad de derivadas.
 
-## INTERFAZ
+## Interfaz Secante
 
 1.Seleccione un ejemplo a resolver.
 
@@ -44,9 +44,7 @@ Similar a Newton, pero no requiere calcular la derivada. Usa dos aproximaciones 
 
 <img width="863" height="557" alt="Captura de pantalla 2026-11-19 a la(s) 5 00 41 pm" src="https://github.com/user-attachments/assets/cebba15c-f03f-4aa1-a001-c42e7baa5e72" />
 
-## Método de Eliminación de Gauss
 
-Método directo para resolver sistemas de ecuaciones lineales. Transforma la matriz aumentada en una matriz triangular superior mediante operaciones elementales de fila (intercambio, multiplicación y suma de filas). Una vez triangulada, se resuelve por sustitución hacia atrás. Proporciona la solución exacta (salvo errores de redondeo).
 
 
 
