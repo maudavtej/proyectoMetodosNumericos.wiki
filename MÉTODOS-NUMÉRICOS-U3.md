@@ -3,7 +3,7 @@
 
 Método directo para resolver sistemas de ecuaciones lineales. Transforma la matriz aumentada en una matriz triangular superior mediante operaciones elementales de fila (intercambio, multiplicación y suma de filas). Una vez triangulada, se resuelve por sustitución hacia atrás. Proporciona la solución exacta (salvo errores de redondeo).
 
-## INTERFAZ
+## Interfaz Eliminación de Gauss
 
 1.El programa mostrará por defecto el máximo de ecuaciones que puede resolver. Con las flechas de navegación ("<" y ">") podrá cambiar el tamaño del sistema de ecuaciones.
 
@@ -21,7 +21,7 @@ Método directo para resolver sistemas de ecuaciones lineales. Transforma la mat
 
 Método iterativo para sistemas lineales. Despeja cada variable y calcula nuevas aproximaciones usando inmediatamente los valores recién calculados dentro de la misma iteración. Requiere que la matriz sea estrictamente diagonal dominante para garantizar convergencia. Converge más rápido que Jacobi.
 
-## INTERFAZ
+## Interfaz Gauss-Seidel
 
 1.Seleccione un ejemplo a resolver y con el botón "Seleccionar", el programa le mostrará la solución.
 
@@ -35,7 +35,7 @@ Método iterativo para sistemas lineales. Despeja cada variable y calcula nuevas
 
 Método iterativo para sistemas lineales. A diferencia de Gauss-Seidel, usa exclusivamente los valores de la iteración anterior para calcular todas las nuevas aproximaciones (no actualiza en el momento). También requiere matriz estrictamente diagonal dominante. Es más simple de paralelizar pero converge más lento que Gauss-Seidel.
 
-## INTERFAZ
+## Interfaz Jacobi
 
 1.El método de Jacobi funciona de manera similar al método de Gauss-Seidel. Se selecciona un ejemplo y se usa el botón "Calcular" para obtener el resultado.
 
