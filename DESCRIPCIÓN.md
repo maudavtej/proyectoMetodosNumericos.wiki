@@ -4,7 +4,7 @@ Uso de lenguaje **JAVA** con interfaz gráfica en **JAVA SWING** para el desarro
 
 
 
-## INTERFAZ
+## INTERFAZ PRINCIPAL
 
 La interfaz principal muestra una portada e introducción de los métodos numéricos. Cuenta con dos botones:
 
