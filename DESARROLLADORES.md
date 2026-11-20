@@ -12,8 +12,8 @@
 
 > **Proyecto desarrollado por:**
 
-### 👤 De la Cruz Bárcenas Abraham
-### 👤 Dávila Tejero Mauricio Eloy
+### 👤 De la Cruz Barcenas Abraham
+### 👤 Davila Tejero Mauricio Eloy
 
 <br/>
 
