@@ -4,7 +4,7 @@
 
 Es un método de factorización LU donde la matriz A = LU, con L triangular inferior con unos en la diagonal y U triangular superior. Se resuelve primero Lv = b (sustitución hacia adelante) y luego Ux = v (sustitución hacia atrás). Útil para resolver múltiples sistemas con la misma matriz A.
 
-## INTERFAZ Doolittle
+## Interfaz Doolittle
 
 1. El programa muestra pantalla siguiente, donde se puede ingresar el sistema de ecuaciones.
 
