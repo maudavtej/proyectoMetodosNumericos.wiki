@@ -10,7 +10,7 @@ La interfaz principal muestra una portada e introducción de los métodos numér
 
 <img width="893" height="664" alt="Captura de pantalla 2026-11-19 a la(s) 5 27 01 pm" src="https://github.com/user-attachments/assets/bfeef786-6a84-4d7b-ab09-5915fe8031da" />
 
-Botón "Salir", funciona para salir y cerrar el programa.
+Botón "Salir", funciona para cerrar el programa.
 
 Botón "Continuar", muestra al usuario el desarrollo de los métodos.
 
@@ -19,7 +19,7 @@ Botón "Continuar", muestra al usuario el desarrollo de los métodos.
 
 Cada panel cuenta con los botones "Seleccionar", "Regresar" y  dos botones de navegación ("<" (anterior), ">"(siguiente)).
 
-Con el botón "Seleccionar" puede revisar y probar el método.
+Con el botón "Seleccionar" puodrá revisar y probar el método.
 
 Con los botones de navegación podrá revisar cada método.
 
