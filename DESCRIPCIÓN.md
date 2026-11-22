@@ -19,9 +19,9 @@ Botón "Continuar", muestra al usuario el desarrollo de los métodos.
 
 Cada panel cuenta con los botones "Seleccionar", "Regresar" y  dos botones de navegación ("<" (anterior), ">"(siguiente)).
 
-Con el botón "Seleccionar" puodrá revisar y probar el método.
+Con el botón "Seleccionar" podrá revisar y probar el método.
 
-Con los botones de navegación podrá revisar cada método.
+Con los botones de navegación podrá navegar entre cada uno de los métodos.
 
 
 <img width="888" height="645" alt="Captura de pantalla 2026-11-19 a la(s) 5 32 34 pm" src="https://github.com/user-attachments/assets/ddcc0439-6dd6-48d0-959d-a4f4adc96681" />
